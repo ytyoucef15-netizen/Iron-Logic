@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmad Fitness Pro | Elite Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AHMAD<span>FIT</span></div>
+        <ul>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#meals">Nutrition</a></li>
+            <li><a href="#training">Training</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="hero">
+            <h1 id="quote">"LOADING..."</h1>
+            <p>SCIENCE-BASED TRAINING & NUTRITION</p>
+        </div>
+    </header>
+
+    <section id="calculator" class="glass-card">
+        <h2><span class="icon">📊</span> Advanced BMR Calculator</h2>
+        <div class="calc-grid">
+            <input type="number" id="age" placeholder="Age">
+            <input type="number" id="height" placeholder="Height (cm)">
+            <input type="number" id="weight" placeholder="Weight (kg)">
+            <select id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <button onclick="calculateFitness()">Calculate My Needs</button>
+        </div>
+        <div id="results" class="results-box" style="display:none;">
+            <div class="res-item">Maintenance: <span id="maint">0</span> kcal</div>
+            <div class="res-item cutting">Cutting (Lose): <span id="cut">0</span> kcal</div>
+            <div class="res-item bulking">Bulking (Gain): <span id="bulk">0</span> kcal</div>
+        </div>
+    </section>
+
+    <section id="meals" class="glass-card">
+        <h2><span class="icon">🍽️</span> Daily Meal Logger</h2>
+        <div class="meal-input">
+            <input type="text" id="meal-name" placeholder="Meal Name (e.g. Oats & Eggs)">
+            <input type="number" id="meal-cal" placeholder="Calories (kcal)">
+            <button onclick="addMeal()">Add to Diary</button>
+        </div>
+        <ul id="meal-list"></ul>
+        <div class="total-tracker">Total Consumed: <span id="total-val">0</span> / <span id="target-val">0</span> kcal</div>
+    </section>
+
+    <section id="training">
+        <h2><span class="icon">💪</span> Professional Training Splits</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Push Pull Legs (PPL)</h3>
+                <p>Focuses on major muscle groups twice a week. Ideal for hypertrophy.</p>
+                <a href="https://www.youtube.com/results?search_query=push+pull+legs+workout" target="_blank" class="btn-video">View Routine</a>
+            </div>
+            <div class="card science">
+                <h3>Scientific Tip #1</h3>
+                <p>Progressive Overload is the key. Increase weight or reps every week to keep growing.</p>
+            </div>
+            <div class="card">
+                <h3>Arnold Split</h3>
+                <p>Chest/Back, Shoulders/Arms, Legs. High intensity for advanced aesthetics.</p>
+                <a href="https://www.youtube.com/results?search_query=arnold+split+workout" target="_blank" class="btn-video">View Routine</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
